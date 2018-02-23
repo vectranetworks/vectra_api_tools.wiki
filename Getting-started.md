@@ -12,4 +12,9 @@ Once installed, VAT can be imported into any python code using the following:
 ```python
 import vat
 ```
+or scripts can be run by changing the the script directory and running
+```
+python <script>
+```
+Help is available for all scripts using the -h or --help flag
 
