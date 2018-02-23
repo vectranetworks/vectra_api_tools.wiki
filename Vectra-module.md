@@ -16,7 +16,7 @@ vc = vectra.VectraClient(url='https://www.example.com', token='auipvauineiqubvad
 
 Once an instance of the VectraClient has been intantiated, the following methods can be use:  
 
-* Get hosts:
+**Get hosts:**
 
 This method has a page_size limit of 5000 objects and should be used when response does not exceed this limit. If response exceeds 5000 objects, use get_all_hosts(). Use of parameters is recommended
 ```python
@@ -49,7 +49,7 @@ vc.get_host()
 >* threat: threat score (int)
 >* threat_gte: threat score greater than or equal to (int)
 
-* Get all hosts:
+**Get all hosts:**
 
 This method is a generator and should be used when the response exceeds the limit of 5000 objects. When using this method, you must instantiate the generator and then call next(), or iterate over the generator.
 
@@ -63,7 +63,7 @@ for page in host_generator:
 
 > Parameters used with get_detections() can be used and are optional
 
-Get host by id:
+**Get host by id:**
 ```python
 vc.get_host_by_id(host_id=1)
 ```
@@ -72,7 +72,7 @@ vc.get_host_by_id(host_id=1)
 >* host_id: host id - required
 >* fields: comma separated string of fields to be filtered and returned - optional
 
-Set host as key asset:
+**Set host as key asset:**
 ```python
 vc.set_key_asset(host_id=1)
 ```
@@ -81,7 +81,7 @@ vc.set_key_asset(host_id=1)
 >* id: id of host needing to be set - required
 >* set: set flag to False if unsetting host as key asset (bool)
 
-* Get detections:
+**Get detections:**
 
 This method has a page_size limit of 5000 objects and should be used when response does not exceed this limit. If response exceeds 5000 objects, use get_all_detections(). Use of parameters is recommended.
 ```python
@@ -111,7 +111,7 @@ vc.get_detections()
 >* threat: threat score (int)
 >* threat_gte threat score is greater than or equal to (int)
 
-Get all detections:
+**Get all detections:**
 
 This method is a generator and should be used when the response exceeds the limit of 5000 objects. When using this method, you must instantiate the generator and then call next, or iterate over the generator.
 
@@ -125,7 +125,7 @@ for page in detection_generator:
 
 > Parameters used with get_detections() can be used and are optional
 
-Get detections by id:
+**Get detections by id:**
 ```python
 vc.get_detections_by_id(detection_id=1)
 ```
@@ -134,7 +134,7 @@ vc.get_detections_by_id(detection_id=1)
 >* det_id: detection id - required
 >* fields: comma separated string of fields to be filtered and returned
 
-Create threat feed:
+**Create threat feed:**
 ```python
 vc.create_feed(name='sample', category='exfil', certainty='Medium', itype='Exfiltration', duration=14)
 ```
@@ -147,7 +147,7 @@ vc.create_feed(name='sample', category='exfil', certainty='Medium', itype='Exfil
 >* duration: days that the threat feed will be applied
 >* **_Values for category, itype, and certainty are case sensitive_**
 
-Delete threat feed:
+**Delete threat feed:**
 ```python
 vc.delete_feed(feed_id=1)
 ```
@@ -155,14 +155,14 @@ vc.delete_feed(feed_id=1)
 > Parameters
 >* feed_id: id of threat feed (returned by get_feed_by_name())
 
-List threat feeds:
+**List threat feeds:**
 ```python
 vc.get_feeds()
 ```
 
 > No parameters
 
-Get threat feed by name:
+**Get threat feed by name:**
 ```python
 vc.get_feed_by_name(name='sample')
 ```
@@ -170,7 +170,7 @@ vc.get_feed_by_name(name='sample')
 > Parameters
 >* name: name of threat feed
 
-Post stix file:
+**Post STIX file:**
 ```python
 vc.post_stix_file(feed_id=1, stix_file='stix.xml')
 ```
@@ -179,7 +179,7 @@ vc.post_stix_file(feed_id=1, stix_file='stix.xml')
 >* feed_id: id of threat feed (returned by get_feed_by_name())
 >* stix_file: stix filename
 
-Access custom endpoint:
+**Access custom endpoint:**
 ```python
 vc.custom_endpoint(path='/health')
 ```
