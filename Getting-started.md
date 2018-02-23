@@ -8,5 +8,8 @@ To install run the following command from the root directory:
 ```
 python setup.py install
 ```
-
+Once installed, VAT can be imported into any python code using the following:
+```python
+import vat
+```
 
