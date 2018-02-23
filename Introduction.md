@@ -1,7 +1,0 @@
-**Vectra API Tools** is set of resources that is designed to save time and repetitive work by providing a python library that simplifies interaction with the Vectra API, scripts that can be run from the commandline, and additional resources that can bring value to the Vectra API. It was built to be a project to allow not only Vectra, but the Vectra community to contribute to the success of its customers.
-
-The current repository is broken down into the following:
-*modules - this directory contains the modules associated with the vectra-api-tools library
-*scripts - collection of scripts to interact with the Vectra api. These scripts can also be used as a reference on how to leverage the VAT lib
-*tests - collection of tests that can be used to validate the VAT library
-*Vectra_APIv1.postman_collection is a collection of queries for Postman. It has all of the current endpoints and and associated parameters for each endpoint
