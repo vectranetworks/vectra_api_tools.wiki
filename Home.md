@@ -7,5 +7,5 @@ The current repository is broken down into the following:
 * _tests_ - collection of tests that can be used to validate the VAT library   
 * _Vectra\_APIv1.postman\_collection_ is a collection of queries for Postman. It has all of the current endpoints and and associated parameters for each endpoint
 
-**Current version**
+**Current version**  
 1.0rc1
