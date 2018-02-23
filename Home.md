@@ -8,6 +8,8 @@ The current repository is broken down into the following:
 * _Vectra\_APIv1.postman\_collection_ is a collection of queries for Postman. It has all of the current endpoints and and associated parameters for each endpoint
 
 **Current version**  
-1.0rc1
-**License**  
-Apache 2
+* 1.0rc1  
+
+
+**License**    
+* Apache 2
