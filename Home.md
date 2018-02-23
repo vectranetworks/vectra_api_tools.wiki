@@ -9,3 +9,5 @@ The current repository is broken down into the following:
 
 **Current version**  
 1.0rc1
+**License**  
+Apache 2
