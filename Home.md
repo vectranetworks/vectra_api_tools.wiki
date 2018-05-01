@@ -16,8 +16,8 @@ https://github.com/vectranetworks/vectra_api_tools/wiki
 **License**    
 Apache 2
 
-**Installation**
-pip:
-`pip install vectra_api_tools`
-source:
-`python setup.py install`
+**Installation**  
+pip:  
+`pip install vectra_api_tools`  
+source:  
+`python setup.py install`  
