@@ -19,5 +19,6 @@ Apache 2
 **Installation**  
 pip:  
 `pip install vectra_api_tools`  
+  
 source:  
 `python setup.py install`  
